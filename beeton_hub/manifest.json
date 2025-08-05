@@ -1,0 +1,9 @@
+{
+  "domain": "beeton_hub",
+  "name": "Beeton Hub",
+  "version": "0.1.0",
+  "requirements": [],
+  "codeowners": ["@97cweb"],
+  "iot_class": "local_polling",
+  "config_flow": true
+}
